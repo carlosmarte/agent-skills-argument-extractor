@@ -1,0 +1,1 @@
+Please run vulnrem against this repo. Use these arguments: --clone-url https://github.com/myorg/myrepo --branch main --setup-script scripts/setup.sh --test-script scripts/smoke.sh --vulns ./scans/vulns.jsonl

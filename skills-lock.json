@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "skills": {
+    "agentteams": {
+      "source": "carlosmarte/agent-skills-agentteams",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/agentteams/SKILL.md",
+      "computedHash": "379cb284d6f6ca0102e9e19022688ea01dbb7b43f468602a95a99a28b1793616"
+    },
+    "agentteams-assets": {
+      "source": "carlosmarte/agent-skills-agentteams",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/agentteams-assets/SKILL.md",
+      "computedHash": "51ce1131b61f43064060de97a68f5f7f98f48ff02efb71001de0fb8116069557"
+    }
+  }
+}

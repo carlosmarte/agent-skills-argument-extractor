@@ -1,0 +1,1 @@
+Run vulnrem with --clone-url not-a-url --branch ..bad --setup-script /etc/passwd --test-script scripts/smoke.sh --vulns notes.txt

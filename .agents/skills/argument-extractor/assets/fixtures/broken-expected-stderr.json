@@ -1,0 +1,30 @@
+{
+  "errors": [
+    {
+      "field": "clone_url",
+      "input": "not-a-url",
+      "reason": "Input should be a valid URL, relative URL without a base",
+      "type": "url_parsing"
+    },
+    {
+      "field": "branch",
+      "input": "..bad",
+      "reason": "Value error, branch must match git ref-name rules (no leading '/', no '..', no '//', no trailing '/' or '.lock')",
+      "type": "value_error"
+    },
+    {
+      "field": "setup_script",
+      "input": "/etc/passwd",
+      "reason": "Value error, script path must be repo-relative, not absolute",
+      "type": "value_error"
+    },
+    {
+      "field": "vulns",
+      "input": "notes.txt",
+      "reason": "Value error, vulns path must end in .jsonl or .json",
+      "type": "value_error"
+    }
+  ],
+  "hint": "Re-prompt the source (user or LLM) with the failing fields above; do NOT invoke downstream tools.",
+  "schema": "vulnrem-run"
+}

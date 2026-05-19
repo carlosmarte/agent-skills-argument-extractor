@@ -1,0 +1,42 @@
+{
+  "description": "Inputs for a vulnrem agent run: clone a repo, set it up, smoke-test it, scan vulns.",
+  "properties": {
+    "branch": {
+      "default": "main",
+      "description": "Branch to check out. Defaults to 'main'.",
+      "title": "Branch",
+      "type": "string"
+    },
+    "clone_url": {
+      "description": "HTTPS git URL of the target repository.",
+      "format": "uri",
+      "maxLength": 2083,
+      "minLength": 1,
+      "title": "Clone Url",
+      "type": "string"
+    },
+    "setup_script": {
+      "description": "Repo-relative path to the setup script (e.g. scripts/setup.sh).",
+      "title": "Setup Script",
+      "type": "string"
+    },
+    "test_script": {
+      "description": "Repo-relative path to the smoke-test script (e.g. scripts/smoke.sh).",
+      "title": "Test Script",
+      "type": "string"
+    },
+    "vulns": {
+      "description": "Path to a JSONL file of vulnerability findings.",
+      "title": "Vulns",
+      "type": "string"
+    }
+  },
+  "required": [
+    "clone_url",
+    "setup_script",
+    "test_script",
+    "vulns"
+  ],
+  "title": "VulnremRunArgs",
+  "type": "object"
+}

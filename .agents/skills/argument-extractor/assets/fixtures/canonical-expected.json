@@ -1,0 +1,7 @@
+{
+  "branch": "main",
+  "clone_url": "https://github.com/myorg/myrepo",
+  "setup_script": "scripts/setup.sh",
+  "test_script": "scripts/smoke.sh",
+  "vulns": "./scans/vulns.jsonl"
+}
